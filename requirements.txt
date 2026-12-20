@@ -1,0 +1,16 @@
+# Indicative Python dependencies: actual versions used are not pinned in the uploaded scripts.
+numpy
+pandas
+scipy
+matplotlib
+statsmodels
+openpyxl
+biopython
+geopandas
+pycountry
+country-converter
+adjustText
+shapely
+Pillow
+networkx
+seaborn
